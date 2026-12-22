@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbf7f3">
+<meta name="description" content="Explore Fine China’s Closet: body care, fragrances, technology accessories and everyday essentials. Browse photos and enquire on WhatsApp.">
+<title>Fine China’s Closet | Shop the collection</title>
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<link rel="stylesheet" href="styles.css">
+<script defer src="data/catalog.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#shop">Skip to collections</a>
+<header>
+  <div class="shell nav">
+    <a href="#" class="brand" aria-label="Fine China’s Closet home"><img src="assets/logo.webp" alt="" width="68" height="68"><span>Fine China’s <em>Closet</em></span></a>
+    <nav aria-label="Main navigation"><a href="#shop">Shop</a><a href="#contact">Contact</a></nav>
+    <button class="bag" id="listButton" type="button">Enquiry list <span id="listCount">0</span></button>
+  </div>
+</header>
+<main>
+<section class="hero shell" aria-labelledby="heroTitle">
+  <div class="hero-copy">
+    <img class="hero-logo" src="assets/logo.webp" alt="Original Fine China’s Closet logo" width="138" height="138">
+    <h1 id="heroTitle">Find your next<br><em>favourite.</em></h1>
+    <p>From indulgent body care and fragrance to clever everyday finds. Browse the collection and enquire about the items you love.</p>
+    <div class="hero-actions"><a class="primary" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a><a class="secondary contact-link" href="https://wa.me/17189159340">Chat on WhatsApp</a></div>
+  </div>
+  <div class="hero-visual">
+    <img class="hero-main" src="assets/fragrance-mists.webp" alt="Fine China’s Closet assortment of fragrance mists">
+    <img class="hero-inset" src="assets/strawberry-dream.webp" alt="EOS Strawberry Dream body lotion and mist">
+    <div class="image-caption">CARE &amp; EVERYDAY FINDS</div>
+  </div>
+</section>
+<section id="shop" class="shell catalogue" aria-labelledby="shopTitle">
+  <div class="section-header"><div><p class="eyebrow">THE COLLECTION</p><h2 id="shopTitle">Explore the shop</h2></div><p>Choose an item to see its photo. Enquire for current prices and availability.</p></div>
+  <div class="catalogue-controls">
+    <div class="filters" id="filters" aria-label="Filter by category"></div>
+    <label class="search"><span aria-hidden="true">⌕</span><span class="sr-only">Search products</span><input id="search" type="search" placeholder="Search products…" autocomplete="off"></label>
+  </div>
+  <div class="count" id="results" aria-live="polite"></div>
+  <div class="product-grid" id="products"></div>
+  <noscript>JavaScript is needed to browse the interactive catalogue. <a href="https://wa.me/17189159340">Contact the shop on WhatsApp.</a></noscript>
+</section>
+<section id="contact" class="contact-section">
+  <div class="shell contact-content"><div><p class="eyebrow">LET'S CHAT</p><h2>See something you like?</h2><p>Ask about product details, current prices, availability and purchasing arrangements. Add your favourites to your enquiry list to send them together.</p></div><a class="primary contact-link" href="https://wa.me/17189159340">Message +1 718-915-9340 <span aria-hidden="true">↗</span></a></div>
+</section>
+</main>
+<footer class="shell"><span>Fine China’s Closet</span><a href="#shop">Back to collections ↑</a></footer>
+<dialog id="productDialog" aria-labelledby="detailTitle">
+  <div class="modal-wrap"><button class="close" type="button" data-close aria-label="Close product details">×</button><img id="detailImage" alt=""><div class="detail-copy"><p class="eyebrow" id="detailCategory"></p><h2 id="detailTitle"></h2><p id="detailDescription"></p><p class="availability">Price and availability on enquiry.</p><button id="detailAdd" type="button" class="primary"></button><a id="detailWhatsApp" class="secondary" href="https://wa.me/17189159340">Enquire on WhatsApp ↗</a></div></div>
+</dialog>
+<dialog id="listDialog" aria-labelledby="listTitle">
+  <div class="list-wrap"><button class="close" type="button" data-close aria-label="Close enquiry list">×</button><p class="eyebrow">YOUR FAVOURITES</p><h2 id="listTitle">Enquiry list</h2><div id="selected"></div><p id="listHelp">No order or payment is placed until you arrange it with the shop.</p><div class="dialog-actions"><a id="sendList" class="primary" href="https://wa.me/17189159340">Send enquiry ↗</a><button type="button" class="secondary" id="copyList">Copy list</button></div></div>
+</dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,242 @@
+{
+  "source": "finechina.zip",
+  "submitted": 27,
+  "unique": 15,
+  "exact_duplicates": 12,
+  "files": [
+    {
+      "name": "43703.jpg",
+      "duplicates": [],
+      "size": [
+        640,
+        641
+      ],
+      "sha256": "9068328b34fdd30e56259a433fef1dcb352700e52fac63572098f39fbcd85f74",
+      "published_path": "assets/logo.webp",
+      "published_size": [
+        639,
+        640
+      ]
+    },
+    {
+      "name": "43652.jpg",
+      "duplicates": [
+        "43701.jpg"
+      ],
+      "size": [
+        1206,
+        1255
+      ],
+      "sha256": "c9bfb4f248b3247f6517f52306ee10242ff93f71716239848c11a06ee0dbbaa1",
+      "published_path": "assets/headphones.webp",
+      "published_size": [
+        1201,
+        1250
+      ]
+    },
+    {
+      "name": "43689.jpg",
+      "duplicates": [
+        "43618.jpg"
+      ],
+      "size": [
+        1024,
+        1278
+      ],
+      "sha256": "9ec84b9c3c9eaab0b096cb979c90498a8deb72a66bf6eb6c37775177c0357d20",
+      "published_path": "assets/strawberry-dream.webp",
+      "published_size": [
+        1002,
+        1250
+      ]
+    },
+    {
+      "name": "43693.jpg",
+      "duplicates": [
+        "43639.jpg"
+      ],
+      "size": [
+        1092,
+        1457
+      ],
+      "sha256": "ed6703a7cd1d2c7771a2f842a924bd1b263bdd42e758760883d75bf35490cdb5",
+      "published_path": "assets/yellow-body-care.webp",
+      "published_size": [
+        937,
+        1250
+      ]
+    },
+    {
+      "name": "43629.jpg",
+      "duplicates": [
+        "43694.jpg"
+      ],
+      "size": [
+        1206,
+        1404
+      ],
+      "sha256": "b890720cf0034f3fd7546dc9c172133ddad3e841c1ff2c5934456a145df70841",
+      "published_path": "assets/microphone-kit.webp",
+      "published_size": [
+        1074,
+        1250
+      ]
+    },
+    {
+      "name": "43634.jpg",
+      "duplicates": [],
+      "size": [
+        1066,
+        1002
+      ],
+      "sha256": "778ae62f73136058db1c5639881a90358628c1e60696bd0a36f3990f8257d633",
+      "published_path": "assets/toasted-marshmallow.webp",
+      "published_size": [
+        1066,
+        1002
+      ]
+    },
+    {
+      "name": "43615.jpg",
+      "duplicates": [
+        "43688.jpg"
+      ],
+      "size": [
+        848,
+        988
+      ],
+      "sha256": "4164947018883a5089fbb72325209546875d5f3dafefb2452cfc11e988b3fe97",
+      "published_path": "assets/cozy-comfort.webp",
+      "published_size": [
+        848,
+        988
+      ]
+    },
+    {
+      "name": "43692.jpg",
+      "duplicates": [
+        "43624.jpg"
+      ],
+      "size": [
+        897,
+        1230
+      ],
+      "sha256": "9e3b700cddd5f898432085cdad9ae08c93cdb34d37a039d3a41ab43271c4152c",
+      "published_path": "assets/pomegranate-raspberry.webp",
+      "published_size": [
+        897,
+        1230
+      ]
+    },
+    {
+      "name": "43691.jpg",
+      "duplicates": [
+        "43627.jpg"
+      ],
+      "size": [
+        859,
+        1061
+      ],
+      "sha256": "3c364289f112ba8e6af59f0aa59bc0ed63f5107a34125df76936962a753db0f1",
+      "published_path": "assets/pink-champagne.webp",
+      "published_size": [
+        859,
+        1061
+      ]
+    },
+    {
+      "name": "43690.jpg",
+      "duplicates": [
+        "43621.jpg"
+      ],
+      "size": [
+        1170,
+        1240
+      ],
+      "sha256": "a21393ccded91e30980611ee7e88057312db2ffa7a2443139a85d52ae7086934",
+      "published_path": "assets/cashmere-body-care.webp",
+      "published_size": [
+        1170,
+        1240
+      ]
+    },
+    {
+      "name": "43700.jpg",
+      "duplicates": [
+        "43645.jpg"
+      ],
+      "size": [
+        1206,
+        1278
+      ],
+      "sha256": "b54bf41311cf39b9f88e20ae4c4cbeeac9a480766c5eab84e0fb96ca94c96258",
+      "published_path": "assets/kitchen-knife-set.webp",
+      "published_size": [
+        1180,
+        1250
+      ]
+    },
+    {
+      "name": "43695.jpg",
+      "duplicates": [
+        "43632.jpg"
+      ],
+      "size": [
+        1206,
+        1724
+      ],
+      "sha256": "5057e9ee8d47c8060c2de4043fb4d4012ae10e86bc3e6df7e7194893c4650b5a",
+      "published_path": "assets/jump-starter.webp",
+      "published_size": [
+        874,
+        1250
+      ]
+    },
+    {
+      "name": "43698.jpg",
+      "duplicates": [
+        "43636.jpg"
+      ],
+      "size": [
+        1206,
+        1242
+      ],
+      "sha256": "9ff8e0057bf7cfe00eb73e17967378cb8b77eb5986b06fc03172fb32c896e342",
+      "published_path": "assets/charging-station.webp",
+      "published_size": [
+        1206,
+        1242
+      ]
+    },
+    {
+      "name": "43699.jpg",
+      "duplicates": [
+        "43644.jpg"
+      ],
+      "size": [
+        1206,
+        1706
+      ],
+      "sha256": "3a6d8a328254fdf0cbba7bb55f1534bf7bfc4cecf82cc2c83772f3b02314c750",
+      "published_path": "assets/camping-fan.webp",
+      "published_size": [
+        884,
+        1250
+      ]
+    },
+    {
+      "name": "43702.jpg",
+      "duplicates": [],
+      "size": [
+        4032,
+        3024
+      ],
+      "sha256": "69d8a6d33bc7c621435865b24f1c82677450fccd78196cc88f886ae5870dbb0f",
+      "published_path": "assets/fragrance-mists.webp",
+      "published_size": [
+        1250,
+        938
+      ]
+    }
+  ]
+}
